@@ -35,14 +35,14 @@ I enjoy building new tools, experimenting with technologies, and contributing to
 
 ## Contribution Activity
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MrDolphin-gud&theme=dracula&hide_border=true&area=true" />
+  <img width="100%" src="https://raw.githubusercontent.com/MrDolphin-gud/MrDolphin-gud/output/activity-graph.svg" />
 </p>
 
 ---
 
 ## Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MrDolphin-gud&theme=dracula&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+  <img src="https://github-trophies.vercel.app/?username=MrDolphin-gud&theme=dracula&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
 </p>
 
 ---
