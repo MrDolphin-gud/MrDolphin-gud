@@ -16,18 +16,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Generate activity graph
+        run: python3 .github/scripts/activity_graph.py dist/activity-graph.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: MrDolphin-gud
+
       - uses: Platane/snk@v3
         with:
           github_user_name: MrDolphin-gud
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Generate activity graph
-        run: python3 .github/scripts/activity_graph.py dist/activity-graph.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: MrDolphin-gud
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
