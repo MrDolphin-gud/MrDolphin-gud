@@ -21,9 +21,35 @@ I enjoy building new tools, experimenting with technologies, and contributing to
 
 ---
 
+## GitHub Stats
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrDolphin-gud&show_icons=true&theme=dracula&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrDolphin-gud&layout=compact&theme=dracula&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MrDolphin-gud&theme=dracula&hide_border=true" />
+</p>
+
+---
+
+## Contribution Activity
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MrDolphin-gud&theme=dracula&hide_border=true&area=true" />
+</p>
+
+---
+
+## Trophies
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MrDolphin-gud&theme=dracula&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+</p>
+
+---
+
 ## Contribution Snake
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/MrDolphin-gud/MrDolphin-gud/output/github-snake-dark.svg" />
 </p>
 
 ---
@@ -32,7 +58,6 @@ I enjoy building new tools, experimenting with technologies, and contributing to
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" />
 </p>
-
 
 ---
 
