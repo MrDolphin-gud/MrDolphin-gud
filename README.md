@@ -23,11 +23,6 @@ I enjoy building new tools, experimenting with technologies, and contributing to
 
 ## GitHub Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrDolphin-gud&show_icons=true&theme=dracula&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrDolphin-gud&layout=compact&theme=dracula&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=MrDolphin-gud&theme=dracula&hide_border=true" />
 </p>
 
